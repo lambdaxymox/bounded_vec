@@ -1,6 +1,6 @@
 [package]
 name = "bounded_vec"
-version = "2.3.0"
+version = "2.4.0"
 rust-version = "1.101.0"
 edition = "2024"
 authors = ["LambdaXymox <lambda.xymox@gmail.com>"]
