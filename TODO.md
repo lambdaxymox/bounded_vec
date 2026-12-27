@@ -1,3 +1,3 @@
 # TODO
 
-* Eliminate nightly features for optimization and slicing as they become available in stable.
+* Eliminate `slice_range` nightly feature when it stabilizes.
