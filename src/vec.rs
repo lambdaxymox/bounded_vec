@@ -1856,7 +1856,7 @@ where
     pub fn replace_insert(&mut self, index: usize, value: T) {
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!(
                 "replace_insert index out of bounds: Got index `{index}`. Need index `{index}` <= len, where len is `{length}`."
@@ -1865,7 +1865,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn capacity_failure(length: usize) -> ! {
             panic!("replace_insert vector full: The insertion index is `{length}`, and the vector is full");
         }
@@ -1989,7 +1989,7 @@ where
     pub fn shift_insert(&mut self, index: usize, value: T) {
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!(
                 "shift_insert index out of bounds: Got index `{index}`. Need index `{index}` <= len, where len is `{length}`."
@@ -1998,7 +1998,7 @@ where
 
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn capacity_failure(length: usize) -> ! {
             panic!(
                 "shift_insert vector full: The vector has length `{length}` equal to its capacity, so there is no more room to insert elements."
@@ -2121,7 +2121,7 @@ where
     pub fn swap_remove(&mut self, index: usize) -> T {
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!("swap_remove index out of bounds: Got `{index}`, length is `{length}`.");
         }
@@ -2233,7 +2233,7 @@ where
     pub fn shift_remove(&mut self, index: usize) -> T {
         #[cold]
         #[track_caller]
-        #[cfg_attr(feature = "nightly", optimize(size))]
+        #[optimize(size)]
         fn index_out_of_bounds_failure(index: usize, length: usize) -> ! {
             panic!("shift_remove index out of bounds: Got `{index}`, length is `{length}`.");
         }
